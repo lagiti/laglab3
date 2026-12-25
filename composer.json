@@ -1,0 +1,11 @@
+{
+    "name": "urfu/tikhomirov",
+    "type": "project",
+    "description": "laglab",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
